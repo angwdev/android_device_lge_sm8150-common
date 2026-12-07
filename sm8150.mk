@@ -161,10 +161,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
 
-# fastbootd
-PRODUCT_PACKAGES += \
-    fastbootd
-
 # Fingerprint
 ifeq ($(findstring mh2lm,$(TARGET_PRODUCT)),)
 PRODUCT_PACKAGES += \
