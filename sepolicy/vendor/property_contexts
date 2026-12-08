@@ -63,3 +63,6 @@ persist.vendor.lge.sys.thermald_miti_off            u:object_r:thermal-engine_pr
 # USB
 ro.vendor.lge.usb.diag_count                        u:object_r:vendor_lge_usb_prop:s0
 vendor.lge.usb.state                                u:object_r:vendor_lge_usb_prop:s0
+
+# Fingerprint
+persist.vendor.fp.                                  u:object_r:vendor_fp_prop:s0
