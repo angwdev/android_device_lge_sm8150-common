@@ -1009,6 +1009,8 @@ vendor/lib64/vendor.lge.hardware.vss_ims@1.0.so
 # Res Control
 vendor/bin/hw/vendor.lge.hardware.powerhint.rescontrol@2.0-service
 vendor/etc/init/vendor.lge.hardware.powerhint.rescontrol@2.0-service.rc
+vendor/etc/per_app_desc.xml
+vendor/etc/ph_config.xml
 vendor/lib/libvendor_rescontrol.so
 vendor/lib/vendor.lge.hardware.powerhint.rescontrol@2.0-common.so
 vendor/lib/vendor.lge.hardware.powerhint.rescontrol@2.0.so
