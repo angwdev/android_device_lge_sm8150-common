@@ -3,3 +3,6 @@ ro.opa.eligible_device=true
 
 # eBPF
 ro.bpf.kver_override=5.10.239
+
+# Charger
+ro.charger.enable_suspend=true
